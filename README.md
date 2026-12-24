@@ -22,7 +22,7 @@ It's free during the beta. You don't need an account or a card.
 </tr>
 <!-- mac:start -->
 <tr>
-<td><b>Mac version coming soon</b><br>It will need macOS 13 or later.</td>
+<td><a href="https://github.com/arwinkt/uniwombat-downloads/releases/download/v0.1.1257/Uniwombat-0.1.1257-mac.dmg"><img src="docs/images/download-mac.webp" width="260" alt="Download for Mac"></a><br>For <b>macOS 13 or later</b>, Intel or Apple chip<br>File: <code>Uniwombat-0.1.1257-mac.dmg</code><br><i>New: not yet tried on an Apple chip Mac, so please tell us how it goes.</i></td>
 </tr>
 <!-- mac:end -->
 </table>
