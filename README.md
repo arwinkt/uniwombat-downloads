@@ -18,11 +18,11 @@ It's free during the beta. You don't need an account or a card.
 
 <table>
 <tr>
-<td><a href="https://github.com/arwinkt/uniwombat-downloads/releases/download/v0.1.1259/Uniwombat-0.1.1259-setup.exe"><img src="docs/images/download-windows.webp" width="260" alt="Download for Windows"></a><br>For <b>Windows 11</b><br>File: <code>Uniwombat-0.1.1259-setup.exe</code></td>
+<td><a href="https://github.com/arwinkt/uniwombat-downloads/releases/download/v0.1.1260/Uniwombat-0.1.1260-setup.exe"><img src="docs/images/download-windows.webp" width="260" alt="Download for Windows"></a><br>For <b>Windows 11</b><br>File: <code>Uniwombat-0.1.1260-setup.exe</code></td>
 </tr>
 <!-- mac:start -->
 <tr>
-<td><a href="https://github.com/arwinkt/uniwombat-downloads/releases/download/v0.1.1259/Uniwombat-0.1.1259-mac.dmg"><img src="docs/images/download-mac.webp" width="260" alt="Download for Mac"></a><br>For <b>macOS 13 or later</b>, Intel or Apple chip<br>File: <code>Uniwombat-0.1.1259-mac.dmg</code><br><i>New: not yet tried on an Apple chip Mac, so please tell us how it goes.</i></td>
+<td><a href="https://github.com/arwinkt/uniwombat-downloads/releases/download/v0.1.1260/Uniwombat-0.1.1260-mac.dmg"><img src="docs/images/download-mac.webp" width="260" alt="Download for Mac"></a><br>For <b>macOS 13 or later</b>, Intel or Apple chip<br>File: <code>Uniwombat-0.1.1260-mac.dmg</code><br><i>New: not yet tried on an Apple chip Mac, so please tell us how it goes.</i></td>
 </tr>
 <!-- mac:end -->
 </table>
