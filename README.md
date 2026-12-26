@@ -5,7 +5,7 @@
   </picture>
 </p>
 
-**Uniwombat is a study planner for uni students. It keeps your classes, due dates, assignments, research and grades together on your own computer.**
+**Uniwombat is a study app for uni students with Ari, a wombat who helps you work out what to do next. Your classes, due dates, assignments, research and grades stay together on your own computer.**
 
 > [!IMPORTANT]
 > **Uniwombat is still in beta testing.** Expect some rough edges.
@@ -18,11 +18,11 @@ It's free during the beta. You don't need an account or a card.
 
 <table>
 <tr>
-<td><a href="https://github.com/arwinkt/uniwombat-downloads/releases/download/v0.1.1261/Uniwombat-0.1.1261-setup.exe"><img src="docs/images/download-windows.webp" width="260" alt="Download for Windows"></a><br>For <b>Windows 11</b><br>File: <code>Uniwombat-0.1.1261-setup.exe</code></td>
+<td><a href="https://github.com/arwinkt/uniwombat-downloads/releases/download/v0.1.1262/Uniwombat-0.1.1262-setup.exe"><img src="docs/images/download-windows.webp" width="260" alt="Download for Windows"></a><br>For <b>Windows 11</b><br>File: <code>Uniwombat-0.1.1262-setup.exe</code></td>
 </tr>
 <!-- mac:start -->
 <tr>
-<td><a href="https://github.com/arwinkt/uniwombat-downloads/releases/download/v0.1.1261/Uniwombat-0.1.1261-mac.dmg"><img src="docs/images/download-mac.webp" width="260" alt="Download for Mac"></a><br>For <b>macOS 13 or later</b>, Intel or Apple chip<br>File: <code>Uniwombat-0.1.1261-mac.dmg</code><br><i>New: not yet tried on an Apple chip Mac, so please tell us how it goes.</i></td>
+<td><a href="https://github.com/arwinkt/uniwombat-downloads/releases/download/v0.1.1262/Uniwombat-0.1.1262-mac.dmg"><img src="docs/images/download-mac.webp" width="260" alt="Download for Mac"></a><br>For <b>macOS 13 or later</b>, Intel or Apple chip<br>File: <code>Uniwombat-0.1.1262-mac.dmg</code><br><i>New: not yet tried on an Apple chip Mac, so please tell us how it goes.</i></td>
 </tr>
 <!-- mac:end -->
 </table>
@@ -34,10 +34,11 @@ Your computer will show a warning the first time, so read [how to install it](#i
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/images/home-dark.webp">
-    <img src="docs/images/home-light.webp" width="1000" alt="The Home page. It says to start with a problem set due on Friday, then lists the next three days of classes and study, and the deadlines coming up.">
+    <img src="docs/images/home-light.webp" width="1000" alt="The Home page. Ari the wombat holds a book beside a suggestion to start with a risk report due on Monday. Below are the next three days and the deadlines coming up.">
   </picture>
 </p>
 
+- **Ari:** ask "What should I do tonight?" and get one task to start with, and why. Quiz yourself from your own notes, or ask for help when you're stuck.
 - **Classes:** see your timetable and study time in one weekly calendar.
 - **Due dates:** Home shows what's coming up and suggests what to start with.
 - **Assignments:** keep the brief, marking criteria and research for each one together.
@@ -81,6 +82,22 @@ Open **Calendar** to see your classes, study blocks and deadlines side by side. 
 
 <p align="center"><img src="docs/images/step-4-week.webp" width="760" alt="A week in the calendar, Monday to Sunday, with lectures, tutorials, two study blocks and a deadline on Friday."></p>
 
+## Free AI in the beta
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/images/ari-dark.webp">
+    <img src="docs/images/ari-light.webp" width="760" alt="Ari's page. Ari carries a stack of books on his head above the button What should I do tonight? Below it is a 45 minute plan with a first step and the reasons for it.">
+  </picture>
+</p>
+
+Ari plans your night, works out marks and runs recall practice without AI. For AI quizzes and questions, open **Ari** and choose **Check if I can use it free**. If you're 18 or over and there's a place left, you get your own code straight away.
+
+- You get 15 AI requests every 5 hours, up to 40 a week. Places are limited.
+- Ari shows you what will be sent before you send it.
+- Ari's AI stays off for each assignment until you record what your university allows. Ari won't write your assignment for you.
+- AI can make mistakes, so check its answers.
+
 ## Installing it
 
 **Only download Uniwombat from this page.** The app isn't signed with a paid certificate yet, so Windows and macOS will warn you that they don't recognise it. Check that the file came from here and its name matches the one above before you continue.
@@ -111,6 +128,7 @@ On a Mac, keep the app in your **Applications** folder. If Settings says your co
 - Your study records stay on your computer. There's no Uniwombat account, and the app has no ads.
 - The app sends us anonymous counts of how it's used and what goes wrong, but never your name, uni, subject names, marks or writing. It tells you before it starts. You can see what is sent, or turn it off, in **Settings** under **Usage counts**.
 - The app also goes online to check for updates, and for extras you choose to use, such as connecting your Canvas calendar, searching for research or sending feedback.
+- If you use free Ari, the text you choose to send goes through our server to OpenAI, using a service called OpenRouter. We don't keep your questions, notes or answers.
 - Backups aren't encrypted, and anyone who uses the same Windows or Mac account can open your records.
 
 The full privacy page and terms are in the app, under **Settings**.
