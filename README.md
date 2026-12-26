@@ -18,11 +18,11 @@ It's free during the beta. You don't need an account or a card.
 
 <table>
 <tr>
-<td><a href="https://github.com/arwinkt/uniwombat-downloads/releases/download/v0.1.1260/Uniwombat-0.1.1260-setup.exe"><img src="docs/images/download-windows.webp" width="260" alt="Download for Windows"></a><br>For <b>Windows 11</b><br>File: <code>Uniwombat-0.1.1260-setup.exe</code></td>
+<td><a href="https://github.com/arwinkt/uniwombat-downloads/releases/download/v0.1.1261/Uniwombat-0.1.1261-setup.exe"><img src="docs/images/download-windows.webp" width="260" alt="Download for Windows"></a><br>For <b>Windows 11</b><br>File: <code>Uniwombat-0.1.1261-setup.exe</code></td>
 </tr>
 <!-- mac:start -->
 <tr>
-<td><a href="https://github.com/arwinkt/uniwombat-downloads/releases/download/v0.1.1260/Uniwombat-0.1.1260-mac.dmg"><img src="docs/images/download-mac.webp" width="260" alt="Download for Mac"></a><br>For <b>macOS 13 or later</b>, Intel or Apple chip<br>File: <code>Uniwombat-0.1.1260-mac.dmg</code><br><i>New: not yet tried on an Apple chip Mac, so please tell us how it goes.</i></td>
+<td><a href="https://github.com/arwinkt/uniwombat-downloads/releases/download/v0.1.1261/Uniwombat-0.1.1261-mac.dmg"><img src="docs/images/download-mac.webp" width="260" alt="Download for Mac"></a><br>For <b>macOS 13 or later</b>, Intel or Apple chip<br>File: <code>Uniwombat-0.1.1261-mac.dmg</code><br><i>New: not yet tried on an Apple chip Mac, so please tell us how it goes.</i></td>
 </tr>
 <!-- mac:end -->
 </table>
@@ -108,8 +108,9 @@ On a Mac, keep the app in your **Applications** folder. If Settings says your co
 
 ## Your privacy
 
-- Your study records stay on your computer. There's no Uniwombat account, and the app has no ads, analytics or tracking.
-- The app goes online to check for updates, and for extras you choose to use, such as connecting your Canvas calendar, searching for research or sending feedback.
+- Your study records stay on your computer. There's no Uniwombat account, and the app has no ads.
+- The app sends us anonymous counts of how it's used and what goes wrong, but never your name, uni, subject names, marks or writing. It tells you before it starts. You can see what is sent, or turn it off, in **Settings** under **Usage counts**.
+- The app also goes online to check for updates, and for extras you choose to use, such as connecting your Canvas calendar, searching for research or sending feedback.
 - Backups aren't encrypted, and anyone who uses the same Windows or Mac account can open your records.
 
 The full privacy page and terms are in the app, under **Settings**.
