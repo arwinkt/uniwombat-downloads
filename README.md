@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/images/banner-dark.webp">
-    <img src="docs/images/banner-light.webp" width="1000" alt="Uniwombat. Your classes, due dates and essays, in one place. A wombat reads a book in front of an orange sun, above green hills.">
+    <img src="docs/images/banner-light.webp" width="1000" alt="Uniwombat. A study planner and AI study buddy, in one place. A wombat reads a book in front of an orange sun, above green hills.">
   </picture>
 </p>
 
@@ -18,11 +18,11 @@ It's free during the beta. You don't need an account or a card.
 
 <table>
 <tr>
-<td><a href="https://github.com/arwinkt/uniwombat-downloads/releases/download/v0.1.1262/Uniwombat-0.1.1262-setup.exe"><img src="docs/images/download-windows.webp" width="260" alt="Download for Windows"></a><br>For <b>Windows 11</b><br>File: <code>Uniwombat-0.1.1262-setup.exe</code></td>
+<td><a href="https://github.com/arwinkt/uniwombat-downloads/releases/download/v0.1.1263/Uniwombat-0.1.1263-setup.exe"><img src="docs/images/download-windows.webp" width="260" alt="Download for Windows"></a><br>For <b>Windows 11</b><br>File: <code>Uniwombat-0.1.1263-setup.exe</code></td>
 </tr>
 <!-- mac:start -->
 <tr>
-<td><a href="https://github.com/arwinkt/uniwombat-downloads/releases/download/v0.1.1262/Uniwombat-0.1.1262-mac.dmg"><img src="docs/images/download-mac.webp" width="260" alt="Download for Mac"></a><br>For <b>macOS 13 or later</b>, Intel or Apple chip<br>File: <code>Uniwombat-0.1.1262-mac.dmg</code><br><i>New: not yet tried on an Apple chip Mac, so please tell us how it goes.</i></td>
+<td><a href="https://github.com/arwinkt/uniwombat-downloads/releases/download/v0.1.1263/Uniwombat-0.1.1263-mac.dmg"><img src="docs/images/download-mac.webp" width="260" alt="Download for Mac"></a><br>For <b>macOS 13 or later</b>, Intel or Apple chip<br>File: <code>Uniwombat-0.1.1263-mac.dmg</code><br><i>New: not yet tried on an Apple chip Mac, so please tell us how it goes.</i></td>
 </tr>
 <!-- mac:end -->
 </table>
@@ -38,7 +38,7 @@ Your computer will show a warning the first time, so read [how to install it](#i
   </picture>
 </p>
 
-- **Ari:** ask "What should I do tonight?" and get one task to start with, and why. Quiz yourself from your own notes, or ask for help when you're stuck.
+- **Ari:** ask "What should I do tonight?" and get one task to start with, and why. Quiz yourself from your own notes, or chat with him when you're stuck.
 - **Classes:** see your timetable and study time in one weekly calendar.
 - **Due dates:** Home shows what's coming up and suggests what to start with.
 - **Assignments:** keep the brief, marking criteria and research for each one together.
@@ -94,7 +94,8 @@ Open **Calendar** to see your classes, study blocks and deadlines side by side. 
 Ari plans your night, works out marks and runs recall practice without AI. For AI quizzes and questions, open **Ari** and choose **Check if I can use it free**. If you're 18 or over and there's a place left, you get your own code straight away.
 
 - You get 15 AI requests every 5 hours, up to 40 a week. Places are limited.
-- Ari shows you what will be sent before you send it.
+- Chat back and forth. Ari remembers the recent messages in each chat, and you can stop, retry or edit your last question.
+- The first time, Ari shows you what will be sent and who gets it, and you agree once. After that, **Send** sends your message and the recent messages in that chat. You can take that back in **Connections**.
 - Ari's AI stays off for each assignment until you record what your university allows. Ari won't write your assignment for you.
 - AI can make mistakes, so check its answers.
 
@@ -128,7 +129,7 @@ On a Mac, keep the app in your **Applications** folder. If Settings says your co
 - Your study records stay on your computer. There's no Uniwombat account, and the app has no ads.
 - The app sends us anonymous counts of how it's used and what goes wrong, but never your name, uni, subject names, marks or writing. It tells you before it starts. You can see what is sent, or turn it off, in **Settings** under **Usage counts**.
 - The app also goes online to check for updates, and for extras you choose to use, such as connecting your Canvas calendar, searching for research or sending feedback.
-- If you use free Ari, the text you choose to send goes through our server to OpenAI, using a service called OpenRouter. We don't keep your questions, notes or answers.
+- If you use free Ari, your message, the recent messages in that chat and anything you add go through our server to OpenAI, using a service called OpenRouter. We don't keep your questions, notes or answers.
 - Backups aren't encrypted, and anyone who uses the same Windows or Mac account can open your records.
 
 The full privacy page and terms are in the app, under **Settings**.
