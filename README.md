@@ -5,7 +5,7 @@
   </picture>
 </p>
 
-**Uniwombat is a study app for uni students with Ari, a wombat who helps you work out what to do next. Your classes, due dates, assignments, research and grades stay together on your own computer.**
+**Uniwombat is a study planner and AI study buddy for uni students.** Plan your classes, due dates, assignments, research and grades in one place. Then ask Ari, the wombat, what to do tonight, get quizzed on your own notes, or ask for help when you're stuck.
 
 > [!IMPORTANT]
 > **Uniwombat is still in beta testing.** Expect some rough edges.
