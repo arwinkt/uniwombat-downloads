@@ -18,11 +18,11 @@ It's free during the beta. You don't need an account or a card.
 
 <table>
 <tr>
-<td><a href="https://github.com/arwinkt/uniwombat-downloads/releases/download/v0.1.1263/Uniwombat-0.1.1263-setup.exe"><img src="docs/images/download-windows.webp" width="260" alt="Download for Windows"></a><br>For <b>Windows 11</b><br>File: <code>Uniwombat-0.1.1263-setup.exe</code></td>
+<td><a href="https://github.com/arwinkt/uniwombat-downloads/releases/download/v0.1.1264/Uniwombat-0.1.1264-setup.exe"><img src="docs/images/download-windows.webp" width="260" alt="Download for Windows"></a><br>For <b>Windows 11</b><br>File: <code>Uniwombat-0.1.1264-setup.exe</code></td>
 </tr>
 <!-- mac:start -->
 <tr>
-<td><a href="https://github.com/arwinkt/uniwombat-downloads/releases/download/v0.1.1263/Uniwombat-0.1.1263-mac.dmg"><img src="docs/images/download-mac.webp" width="260" alt="Download for Mac"></a><br>For <b>macOS 13 or later</b>, Intel or Apple chip<br>File: <code>Uniwombat-0.1.1263-mac.dmg</code><br><i>New: not yet tried on an Apple chip Mac, so please tell us how it goes.</i></td>
+<td><a href="https://github.com/arwinkt/uniwombat-downloads/releases/download/v0.1.1264/Uniwombat-0.1.1264-mac.dmg"><img src="docs/images/download-mac.webp" width="260" alt="Download for Mac"></a><br>For <b>macOS 13 or later</b>, Intel or Apple chip<br>File: <code>Uniwombat-0.1.1264-mac.dmg</code><br><i>New: not yet tried on an Apple chip Mac, so please tell us how it goes.</i></td>
 </tr>
 <!-- mac:end -->
 </table>
@@ -87,13 +87,14 @@ Open **Calendar** to see your classes, study blocks and deadlines side by side. 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/images/ari-dark.webp">
-    <img src="docs/images/ari-light.webp" width="760" alt="Ari's page. Ari carries a stack of books on his head above the button What should I do tonight? Below it is a 45 minute plan with a first step and the reasons for it.">
+    <img src="docs/images/ari-light.webp" width="760" alt="A chat with Ari about a risk report. The wombat sits on the student's question, How do I start the risk report? Ari answers with three steps and asks a question back. Saved chats are listed on the left.">
   </picture>
 </p>
 
 Ari plans your night, works out marks and runs recall practice without AI. For AI quizzes and questions, open **Ari** and choose **Check if I can use it free**. If you're 18 or over and there's a place left, you get your own code straight away.
 
 - You get 15 AI requests every 5 hours, up to 40 a week. Places are limited.
+- **Check your draft.** Paste it, or open a Word file or a PDF with text. Ari gives feedback on each marking criterion and quotes your own words. This uses 3 requests, and he won't rewrite your work or give you a mark.
 - Chat back and forth. Ari remembers the recent messages in each chat, and you can stop, retry or edit your last question.
 - The first time, Ari shows you what will be sent and who gets it, and you agree once. After that, **Send** sends your message and the recent messages in that chat. You can take that back in **Connections**.
 - Ari's AI stays off for each assignment until you record what your university allows. Ari won't write your assignment for you.
@@ -129,7 +130,7 @@ On a Mac, keep the app in your **Applications** folder. If Settings says your co
 - Your study records stay on your computer. There's no Uniwombat account, and the app has no ads.
 - The app sends us anonymous counts of how it's used and what goes wrong, but never your name, uni, subject names, marks or writing. It tells you before it starts. You can see what is sent, or turn it off, in **Settings** under **Usage counts**.
 - The app also goes online to check for updates, and for extras you choose to use, such as connecting your Canvas calendar, searching for research or sending feedback.
-- If you use free Ari, your message, the recent messages in that chat and anything you add go through our server to OpenAI, using a service called OpenRouter. We don't keep your questions, notes or answers.
+- If you use free Ari, your message, the recent messages in that chat, any draft you ask him to check and anything else you add go through our server to OpenAI, using a service called OpenRouter. We don't keep your questions, notes or answers.
 - Backups aren't encrypted, and anyone who uses the same Windows or Mac account can open your records.
 
 The full privacy page and terms are in the app, under **Settings**.
