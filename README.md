@@ -18,11 +18,11 @@ It's free during the beta. You don't need an account or a card.
 
 <table>
 <tr>
-<td><a href="https://github.com/arwinkt/uniwombat-downloads/releases/download/v0.1.1264/Uniwombat-0.1.1264-setup.exe"><img src="docs/images/download-windows.webp" width="260" alt="Download for Windows"></a><br>For <b>Windows 11</b><br>File: <code>Uniwombat-0.1.1264-setup.exe</code></td>
+<td><a href="https://github.com/arwinkt/uniwombat-downloads/releases/download/v0.1.1266/Uniwombat-0.1.1266-setup.exe"><img src="docs/images/download-windows.webp" width="260" alt="Download for Windows"></a><br>For <b>Windows 11</b><br>File: <code>Uniwombat-0.1.1266-setup.exe</code></td>
 </tr>
 <!-- mac:start -->
 <tr>
-<td><a href="https://github.com/arwinkt/uniwombat-downloads/releases/download/v0.1.1264/Uniwombat-0.1.1264-mac.dmg"><img src="docs/images/download-mac.webp" width="260" alt="Download for Mac"></a><br>For <b>macOS 13 or later</b>, Intel or Apple chip<br>File: <code>Uniwombat-0.1.1264-mac.dmg</code><br><i>New: not yet tried on an Apple chip Mac, so please tell us how it goes.</i></td>
+<td><a href="https://github.com/arwinkt/uniwombat-downloads/releases/download/v0.1.1266/Uniwombat-0.1.1266-mac.dmg"><img src="docs/images/download-mac.webp" width="260" alt="Download for Mac"></a><br>For <b>macOS 13 or later</b>, Intel or Apple chip<br>File: <code>Uniwombat-0.1.1266-mac.dmg</code><br><i>New: not yet tried on an Apple chip Mac, so please tell us how it goes.</i></td>
 </tr>
 <!-- mac:end -->
 </table>
@@ -39,10 +39,14 @@ Your computer will show a warning the first time, so read [how to install it](#i
 </p>
 
 - **Ari:** ask "What should I do tonight?" and get one task to start with, and why. Quiz yourself from your own notes, or chat with him when you're stuck.
+- **Weekly materials:** add up to 20 lecture files to a week, then ask Ari about them. He shows the passage behind each answer.
+- **Lessons:** learn one idea at a time from your materials, and come back to a saved lesson.
+- **Study map:** keep the ideas you choose and see how they connect.
 - **Classes:** see your timetable and study time in one weekly calendar.
-- **Due dates:** Home shows what's coming up and suggests what to start with.
+- **Due dates:** Home shows what's coming up and suggests what to start with. You can bring in dates and times from Canvas, or from a calendar file if your uni uses something else.
 - **Assignments:** keep the brief, marking criteria and research for each one together.
 - **Research:** save sources and PDFs, and build an APA 7 reference list.
+- **Emails to your uni:** keep track of what you've sent and when to follow up. Uniwombat can't see your inbox and never sends anything.
 - **Grades:** enter your marks to see what they add to your final result and how much is still to come.
 
 <p align="center">
@@ -95,9 +99,12 @@ Ari plans your night, works out marks and runs recall practice without AI. For A
 
 - You get 15 AI requests every 5 hours, up to 40 a week. Places are limited.
 - **Check your draft.** Paste it, or open a Word file or a PDF with text. Ari gives feedback on each marking criterion and quotes your own words. This uses 3 requests, and he won't rewrite your work or give you a mark.
+- **Drafting and editing.** Write emails, notes and plans with Ari, or work on an essay section side by side. Nothing changes until you accept it.
+- **Photos.** Ari turns a photo of your own handwriting, or a scanned page, into words you can check.
 - Chat back and forth. Ari remembers the recent messages in each chat, and you can stop, retry or edit your last question.
 - The first time, Ari shows you what will be sent and who gets it, and you agree once. After that, **Send** sends your message and the recent messages in that chat. You can take that back in **Connections**.
 - Ari's AI stays off for each assignment until you record what your university allows. Ari won't write your assignment for you.
+- Many universities don't allow lecture slides, readings or task sheets in outside AI tools. Check before you share anything you didn't make.
 - AI can make mistakes, so check its answers.
 
 ## Installing it
@@ -130,8 +137,8 @@ On a Mac, keep the app in your **Applications** folder. If Settings says your co
 - Your study records stay on your computer. There's no Uniwombat account, and the app has no ads.
 - The app sends us anonymous counts of how it's used and what goes wrong, but never your name, uni, subject names, marks or writing. It tells you before it starts. You can see what is sent, or turn it off, in **Settings** under **Usage counts**.
 - The app also goes online to check for updates, and for extras you choose to use, such as connecting your Canvas calendar, searching for research or sending feedback.
-- If you use free Ari, your message, the recent messages in that chat, any draft you ask him to check and anything else you add go through our server to OpenAI, using a service called OpenRouter. We don't keep your questions, notes or answers.
-- Backups aren't encrypted, and anyone who uses the same Windows or Mac account can open your records.
+- If you use free Ari, your message, the recent messages in that chat, any draft or photo you give him, passages from materials you've allowed and anything else you add go through our server to OpenAI, using a service called OpenRouter. We don't keep your questions, notes, photos or answers.
+- Backups aren't encrypted and can include saved emails, lessons and notes. Anyone who uses the same Windows or Mac account can open your records.
 
 The full privacy page and terms are in the app, under **Settings**.
 
